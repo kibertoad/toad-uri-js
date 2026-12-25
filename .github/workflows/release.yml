@@ -46,7 +46,7 @@ jobs:
 
       - name: Create Release PR or publish
         id: changesets
-        uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         with:
           # RELEASE_TOKEN is a PAT. Commits pushed and PRs opened with the default
           # GITHUB_TOKEN do not trigger other workflows, so without it the Release PR
